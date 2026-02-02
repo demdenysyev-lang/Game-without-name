@@ -1,0 +1,115 @@
+{
+  "startRoom": "hall",
+  "rooms": [
+    {
+      "id": "hall",
+      "name": "Entrance Hall",
+      "description": "A vast stone hall covered in dust. Tall pillars disappear into darkness. Most paths of the library begin here.",
+      "teleport": false,
+      "exits": {
+        "north": "reading_room",
+        "east": "corridor"
+      },
+      "lockedExits": {}
+    },
+
+    {
+      "id": "reading_room",
+      "name": "Reading Room",
+      "description": "Long wooden tables and hundreds of ancient books. The silence is almost overwhelming.",
+      "teleport": false,
+      "exits": {
+        "south": "hall",
+        "east": "storage"
+      },
+      "lockedExits": {}
+    },
+
+    {
+      "id": "storage",
+      "name": "Storage Room",
+      "description": "Old crates, broken shelves and forgotten supplies from past archivists.",
+      "teleport": false,
+      "exits": {
+        "west": "reading_room",
+        "east": "laboratory"
+      },
+      "lockedExits": {}
+    },
+
+    {
+      "id": "corridor",
+      "name": "Stone Corridor",
+      "description": "A narrow corridor filled with portraits of former librarians. Their eyes seem to follow you.",
+      "teleport": false,
+      "exits": {
+        "west": "hall",
+        "east": "observatory",
+        "north": "portal_room"
+      },
+      "lockedExits": {}
+    },
+
+    {
+      "id": "laboratory",
+      "name": "Laboratory",
+      "description": "A dark alchemical laboratory full of glass bottles and strange tools. Without light it is hard to see anything.",
+      "teleport": false,
+      "exits": {
+        "west": "storage"
+      },
+      "lockedExits": {
+        "north": {
+          "target": "vault",
+          "key": "key"
+        }
+      }
+    },
+
+    {
+      "id": "observatory",
+      "name": "Observatory",
+      "description": "A high dome with a star map painted on the ceiling. Cold air flows from an open window.",
+      "teleport": false,
+      "exits": {
+        "west": "corridor",
+        "north": "archive"
+      },
+      "lockedExits": {}
+    },
+
+    {
+      "id": "vault",
+      "name": "Vault",
+      "description": "Massive metal walls protect the most valuable artifacts. A faint magical pulse can be felt here.",
+      "teleport": false,
+      "exits": {
+        "south": "laboratory"
+      },
+      "lockedExits": {}
+    },
+
+    {
+      "id": "archive",
+      "name": "Archivist's Hall",
+      "description": "The central chamber of the library. The Archivist waits here for the Memory Crystal.",
+      "teleport": false,
+      "exits": {
+        "south": "observatory"
+      },
+      "lockedExits": {}
+    },
+
+    {
+      "id": "portal_room",
+      "name": "Portal Room",
+      "description": "Runes glow on the floor and the air vibrates. A magical portal randomly teleports anyone who steps inside.",
+      "teleport": true,
+      "exits": {
+        "south": "corridor"
+      },
+      "lockedExits": {}
+    }
+  ]
+}
+

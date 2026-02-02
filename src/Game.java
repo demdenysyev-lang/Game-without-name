@@ -1,11 +1,30 @@
+import Commands.Command;
+
+import java.util.HashMap;
+
 public class Game {
+    import Command .*;
+    import java.util.HashMap;
 
-    public void start() {
-    }
+    public class Game {
 
-    public void end() {
-    }
+        private GameData world;
+        private Player player;
+        private HashMap<String, Command> commands;
 
-    public void processCommand(String input) {
+        public void initialization() {
+
+            commands = new HashMap<>();
+
+            world = GameData.loadGameDataFromResources("/locations.json");
+
+            player = new Player();
+
+
+        }
+
+        public void start() {
+            initialization();
+        }
     }
 }
