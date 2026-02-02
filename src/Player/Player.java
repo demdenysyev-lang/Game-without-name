@@ -1,12 +1,25 @@
 package Player;
 
 public class Player {
-    public void move(String direction) {
+
+    private String currentRoomId;
+    private final Inventory inventory;
+
+    public Player(String startRoomId, int inventoryCapacity) {
+        this.currentRoomId = startRoomId;
+        this.inventory = new Inventory(inventoryCapacity);
     }
 
-    public void takeItem(String itemName) {
+
+    public String getCurrentRoomId() {
+        return currentRoomId;
     }
 
-    public void dropItem(String itemName) {
+    public void setCurrentRoomId(String roomId) {
+        this.currentRoomId = roomId;
+    }
+
+    public Inventory getInventory() {
+        return inventory;
     }
 }
